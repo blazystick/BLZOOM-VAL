@@ -1,9 +1,0 @@
-__pycache__/
-*.py[cod]
-*.log
-config.json
-build/
-dist/
-.venv/
-venv/
-.env

@@ -1,74 +1,58 @@
 <div align="center">
 
+<img src="https://capsule-render.vercel.app/api?type=venom&height=220&color=0:07111f,50:123b62,100:00d4ff&text=BLZOOM&fontColor=ffffff&fontSize=76&fontAlignY=42&desc=SEE%20THE%20DISTANCE&descAlignY=63&descSize=18" width="100%" alt="BLZOOM banner" />
+
 # BLZOOM
 
-**A lightweight, real-time screen zoom utility for Windows.**
+### Focus on what is far away.
 
-[![Platform](https://img.shields.io/badge/platform-Windows%2010%2F11-0078D4?style=for-the-badge)](https://www.microsoft.com/windows)
-[![Python](https://img.shields.io/badge/Python-3.10%2B-3776AB?style=for-the-badge&logo=python&logoColor=white)](https://www.python.org/)
-[![Version](https://img.shields.io/badge/version-1.0.0-8A2BE2?style=for-the-badge)]()
+A screen-zoom concept for **VALORANT players** who want to magnify distant areas and inspect opponents more clearly.
+
+[![Platform](https://img.shields.io/badge/Platform-Windows-0078D6?style=for-the-badge&logo=windows&logoColor=white)](#)
+[![Game](https://img.shields.io/badge/Game-VALORANT-FF4655?style=for-the-badge)](#)
+[![Status](https://img.shields.io/badge/Project-Documentation%20Only-6b7280?style=for-the-badge)](#)
 
 </div>
 
-BLZOOM is a desktop magnification tool designed for precise, quick screen zooming. It uses DXcam for screen capture, OpenCV for image processing, and a PySide6 interface.
+---
 
-> **Note:** BLZOOM is an external screen utility. It does not modify Valorant game files or promise compatibility with every game mode or system configuration. Use it in accordance with Riot Games' terms and policies.
+## 🎯 What is BLZOOM?
 
-## Features
+BLZOOM is designed to magnify a selected part of your screen so distant opponents and small visual details can be easier to inspect.
 
-- Smooth, crosshair-centered screen magnification
-- Adjustable zoom from **1.25× to 5.0×**
-- Capture target adapts to the display refresh rate (30–240 FPS cap)
-- Optional mouse-speed reduction while zoom is active, with restoration afterward
-- System tray support and configurable panel hotkey
-- Turkish and English interface
-- Multiple interface themes
+The goal is simple: **bring far-away visuals closer without changing the game's world or your in-game camera.**
 
-## Quick Controls
+## ⚡ Quick Controls
 
-| Action | Default control |
-|---|---|
-| Toggle zoom | Press **Shift twice** quickly |
-| Change zoom level | Hold **Shift** and scroll the mouse wheel |
-| Toggle the control panel | **F2** (configurable in settings) |
+| Action | Shortcut |
+|:--|:--|
+| Toggle zoom | **Double-tap SHIFT** |
+| Adjust zoom level | **Hold SHIFT + scroll mouse wheel** |
+| Toggle control panel | **F2** |
 
-## Requirements
+## 🔍 Why use it?
 
-- Windows 10 or Windows 11, 64-bit
-- Python 3.10 or newer (64-bit recommended)
-- A compatible NVIDIA/Windows graphics capture environment for DXcam
+- Magnify distant areas of the screen.
+- Inspect opponents and visual details more comfortably.
+- Adjust magnification with a quick mouse gesture.
+- Keep the experience focused on visibility and ease of use.
 
-## Run from source
+## ⚠️ Important
 
-1. Install 64-bit Python and make sure `python` works in Command Prompt.
-2. Download or clone this repository.
-3. Open a terminal in the project folder.
-4. Run:
+BLZOOM is an independent, third-party concept and is **not affiliated with, endorsed by, or sponsored by Riot Games**.
 
-```bat
-python -m pip install --upgrade pip
-python -m pip install -r requirements.txt
-python blzoom.py
-```
+Third-party overlays or screen-capture utilities may be restricted by game rules or anti-cheat software. Use only where permitted. This project does not guarantee compatibility with VALORANT or Riot Vanguard.
 
-## Build the EXE
+## 📌 Repository status
 
-Double-click `build.bat`. The script installs the build dependencies and creates a windowed executable in:
+This repository currently contains **only this README**. The application source code, build files, and downloadable executable are not included.
 
-```
-dist\BLZOOM.exe
-```
+---
 
-The build uses PyInstaller. The source file and icon are included in the repository.
+<div align="center">
 
-## Configuration and logs
+**Made by [@blazystick](https://github.com/blazystick)**
 
-BLZOOM stores `config.json` and `app.log` beside the application executable/script.
+<sub>BLZOOM — Bring distant details closer.</sub>
 
-## Disclaimer
-
-BLZOOM is an independent utility and is not affiliated with, endorsed by, or sponsored by Riot Games or Valorant. Use at your own risk. Performance depends on the PC, display, capture support, and game settings.
-
-## Credits
-
-Created by **@blazystick**.
+</div>
